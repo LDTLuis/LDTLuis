@@ -20,7 +20,7 @@ CI on every change, and data integrity enforced at the database level.
 **[Casa Bali Spa](https://spacasabali.com)**: online booking and payments platform, in production for a multi-branch spa.
 
 - REST API in Java 21 + Spring Boot, with an admin dashboard in React + TypeScript
-- 275 automated tests (JUnit 5 + Testcontainers with a real PostgreSQL), run on GitHub Actions on every pull request
+- 600+ automated tests (JUnit 5 + Testcontainers with a real PostgreSQL), run on GitHub Actions on every pull request
 - Mercado Pago and Asaas payments behind a common gateway interface, with idempotent webhooks
 - Overlapping bookings prevented under concurrent requests with PostgreSQL exclusion constraints (GiST)
 
